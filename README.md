@@ -14,4 +14,8 @@ Filter_zp.py|Light curve|Apply matched filter to one-day maps with 16 times zero
 rejected_maps.py|Light curve|Rejected data points according to the hits maps
 Light_curve.ipynb|Light curve| Rejected the data points by visual inspection and generate the light curve image and data with consideration of rejected data points
 | --- | --- | --- |
-PCA_simulated.py
+PCA_simulated.py|PCA|Get the common mode for simulated light curve
+PCA.ipynb|PCA|Get the common mode for light curve of all sources
+| --- | --- | --- |
+stat_prop.ipynb|Stats|Get the statistical property of the light curves (structure function, variability index, etc.)
+Hist_summary.ipynb|Stats|Generate histogram for statistical property
