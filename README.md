@@ -14,7 +14,7 @@ maps_13.py|Map Making|Generate the slurm script for generating thumbnail maps an
 maps_17.py|Map Making|Generate the slurm script for generating thumbnail maps and corresponding light curves from the maps, and start time of maps to make maps for given source and frequency from S17 to S22. (Dataset: dr6v4) | time_XXX.txt; selection_XXX.test; test_XXX.sh (script to get the individual thumbnail map); test_XXX.slurm (run XXX.sh for each timestamps in time_XXX.txt)
 tod2map2.py|Map Making|Code create the thumbnail one-day maps (reference)|thumbnail maps
 get_script.slurm|Map Making|The user input the name and location of the source (ra,dec) (in the script), the script call the above map making python code and output the ten slurm files that calls the map (1-day) making code (tod2map2.py)|thumbnail maps for each AGN
-submit.sh|Map Making|Bash script submit the slurm script (get_script.slurm) to the server, which calls the map (1-day) making code (tod2map2.py) and creates the one-day maps in scratch |thumbnail maps for all AGNs
+submit.sh|Map Making|Bash script submit the slurm script (get_script.slurm) to the server, which calls the map (1-day) making code (tod2map2.py) and creates the one-day maps in scratch |thumbnail maps for each AGNs
 | --- | --- | --- | --- | --- |
 AGN_data_new.py|Light curve|Extract the brightness of the central source in the map after apply the matched filter, also rejected the maps with bad pixels near or at the source|light curves with flagged data due to missing/bad hits
 | --- | --- | **Submit separate SLURM scripts to get light curves for each AGN after the thumbnail maps are generated** | --- | --- |
