@@ -9,10 +9,10 @@ get_script.slurm|Map Making|The user input the name and location of the source (
 submit.sh|Map Making|Bash script submit the slurm script (get_script.slurm) to the server, which calls the map (1-day) making code (tod2map2.py) and creates the one-day maps in scratch |thumbnail maps for all AGNs
 | --- | --- | --- | --- | --- |
 AGN_data_new.py|Light curve|Extract the brightness of the central source in the map after apply the matched filter, also rejected the maps with bad pixels near or at the source|light curves with flagged data due to missing/bad hits
-| --- | --- | Submit separate SLURM scripts to get light curves for each AGN | --- | --- |
+| --- | --- | **Submit separate SLURM scripts to get light curves for each AGN after the thumbnail maps are generated** | --- | --- |
 data.slurm|Light curve|SLURM script to run AGN_data_new.py to get the light curve for each sources acrossing all frequncies and arrays
 get_data.sh|Light curve|Script submitting data.slurm for all sources on the cluster|light curves with flagged data due to missing/bad hits
-| --- | --- | Submit one SLURM script to get get light curves for all AGN | --- | --- |
+| --- | --- | **Submit one SLURM script to get get light curves for all AGN after the thumbnail maps are generated** | --- | --- |
 data.sh|Light curve|Script for getting the light curve of single AGN for all arrays |light curves with flagged data due to missing/bad hits
 data.slurm|Light curve|SLURM script to run data.sh for all AGN |light curves with flagged data due to missing/bad hits
 | --- | --- | --- | --- | --- |
@@ -23,6 +23,11 @@ PCA.ipynb|PCA|Get the common mode for light curve of all sources|---
 | --- | --- | --- | --- |
 stat_prop.ipynb|Stats|Get the statistical property of the light curves (structure function, variability index, etc.)| Information of the statistical property
 Hist_summary.ipynb|Stats|Generate histogram for statistical property|Histograms
+
+**To get light curves across all arrays for one AGN, you need to input the name of the AGN (name) and its coordinate (RA, DEC) following these steps:**
+**1. sbatch get_script.slurm name RA DEC**
+**2. sh submit.sh name**
+
 
 The final data product will have 6 columns:
 1. Time
