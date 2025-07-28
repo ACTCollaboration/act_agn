@@ -1,5 +1,6 @@
 # AGN_ACT
 The code pipeline of light curve generation and analysis for AGNs.
+
 **To get light curves across all arrays for one AGN, you need to input the name of the AGN (name) and its coordinate (RA, DEC) following these steps:**
 
 **1. sbatch get_script.slurm name RA DEC**
@@ -30,9 +31,6 @@ PCA.ipynb|PCA|Get the common mode for light curve of all sources|---
 | --- | --- | --- | --- |
 stat_prop.ipynb|Stats|Get the statistical property of the light curves (structure function, variability index, etc.)| Information of the statistical property
 Hist_summary.ipynb|Stats|Generate histogram for statistical property|Histograms
-
-
-
 
 The final data product will have 6 columns:
 1. Time
