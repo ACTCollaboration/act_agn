@@ -1,5 +1,12 @@
 # AGN_ACT
 The code pipeline of light curve generation and analysis for AGNs.
+**To get light curves across all arrays for one AGN, you need to input the name of the AGN (name) and its coordinate (RA, DEC) following these steps:**
+
+**1. sbatch get_script.slurm name RA DEC**
+
+**2. sh submit.sh name**
+
+Here is the list of code:
 Name of the code| purpose| Description| Outputs
 | :---: | :---: | :---: | :---: |
 maps_13.py|Map Making|Generate the slurm script for generating thumbnail maps and corresponding light curves from the maps, text files for one-day map selection, and start time of maps to make maps for given source, frequency and array from S13 to S16. (Dataset: mr3f). For the maps between S13 and S16, the raw maps need to be copy from the projects directory to the scratch directory to generate the thumbnails maps. There will be a text file listed of raw maps generated for copying them to the scratch directory.| time_XXX.txt; selection_XXX.test; test_XXX.sh (script to get the individual thumbnail map); test_XXX.slurm (run XXX.sh for each timestamps in time_XXX.txt); tod_XXX.txt
@@ -24,9 +31,7 @@ PCA.ipynb|PCA|Get the common mode for light curve of all sources|---
 stat_prop.ipynb|Stats|Get the statistical property of the light curves (structure function, variability index, etc.)| Information of the statistical property
 Hist_summary.ipynb|Stats|Generate histogram for statistical property|Histograms
 
-**To get light curves across all arrays for one AGN, you need to input the name of the AGN (name) and its coordinate (RA, DEC) following these steps:**
-**1. sbatch get_script.slurm name RA DEC**
-**2. sh submit.sh name**
+
 
 
 The final data product will have 6 columns:
