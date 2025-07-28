@@ -31,6 +31,9 @@ Regarding the data without Planck-based calibration, here's the breakdown:
 1. Two observations in 2015 for dozens of light curves.
 2. All points in 2014 for 25 sources.
 3. All points for f150 ar4 light curves.
+   
 The f150 ar4 light curves aren't included in our cosmology analysis due to unreliable detectors and uncertainty about the bandpass, making calibration with Planck difficult.
+
 For calibration, each frequency and array within one season has a constant calibration factor. Final corrections typically range within a few percent, although earlier seasons may have larger variations, up to around 10%.
+
 I recommend removing the data points with zeros in the 4th and 5th columns. Regarding the points without calibration correction, it's up to you whether to keep them or not. Considering that f150 ar4 comprises almost one-third of the data for f150, it might be good to keep them if you're comfortable with a few percent drift.
