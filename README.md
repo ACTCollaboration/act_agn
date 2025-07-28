@@ -9,8 +9,13 @@ get_script.slurm|Map Making|The user input the name and location of the source (
 submit.sh|Map Making|Bash script submit the slurm script (get_script.slurm) to the server, which calls the map (1-day) making code (tod2map2.py) and creates the one-day maps in scratch |thumbnail maps for all AGNs
 | --- | --- | --- | --- | --- |
 AGN_data_new.py|Light curve|Extract the brightness of the central source in the map after apply the matched filter, also rejected the maps with bad pixels near or at the source|light curves with flagged data due to missing/bad hits
+| --- | --- | Submit separate SLURM scripts to get light curves for each AGN | --- | --- |
 data.slurm|Light curve|SLURM script to run AGN_data_new.py to get the light curve for each sources acrossing all frequncies and arrays
 get_data.sh|Light curve|Script submitting data.slurm for all sources on the cluster|light curves with flagged data due to missing/bad hits
+| --- | --- | Submit one SLURM script to get get light curves for all AGN | --- | --- |
+data.sh|Light curve|Script for getting the light curve of single AGN for all arrays |light curves with flagged data due to missing/bad hits
+data.slurm|Light curve|SLURM script to run data.sh for all AGN |light curves with flagged data due to missing/bad hits
+| --- | --- | --- | --- | --- |
 Light_curve.ipynb|Light curve| Rejected the data points by visual inspection and generate the light curve image and data with consideration of rejected data points, and calibration with Planck data.|light curves with flagged data due to missing/bad hits & manually inspection, also flags for calibration.
 | --- | --- | --- | --- |
 PCA_simulated.py|PCA|Get the common mode for simulated light curve| Simulated data
