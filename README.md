@@ -1,5 +1,6 @@
 # AGN_ACT
 The code pipeline of light curve generation and analysis for AGNs.
+Originally developed by Xiaoyi Ma for use on ACT blazars. Copied to ACTCollaboration on Aug 13th 2025.
 
 **To get light curves across all arrays for one AGN, you need to input the name of the AGN (name) and its coordinate (RA, DEC) following these steps:**
 
